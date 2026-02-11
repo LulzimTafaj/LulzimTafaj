@@ -9,23 +9,6 @@ I care about clarity — in architecture, code, and communication — and I enjo
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=lulzim-tafaj&show_icons=true&hide_title=true&count_private=true&include_all_commits=true"
-    height="160"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lulzim-tafaj&layout=compact"
-    height="160"
-  />
-</p>
-
-> A large portion of my work lives in private repositories and production systems.
-
----
-
 ## 💼 Experience Highlights
 
 - Reduced query response times by **30%** by automating data workflows and optimizing database performance for large-scale datasets  
