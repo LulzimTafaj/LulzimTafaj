@@ -2,7 +2,6 @@
 
 I’m a back-end–leaning full-stack engineer focused on building systems that scale, perform, and stay maintainable over time. I’ve worked across startups, consulting, and data-heavy environments, often owning features and infrastructure end-to-end.
 
-I care about clarity — in architecture, code, and communication — and I enjoy turning complex requirements into practical, reliable solutions.
 
 📍 Open to remote opportunities  
 🔗 [LinkedIn](https://www.linkedin.com/in/lulzim-tafaj/)
